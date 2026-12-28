@@ -1,0 +1,23 @@
+plugins {
+    id 'fabric-loom' version '1.6-SNAPSHOT'
+}
+
+version = '0.1.0'
+group = 'com.example.leanfps'
+base {
+    archivesName = 'leanfps'
+}
+
+repositories {
+    mavenCentral()
+}
+
+dependencies {
+    minecraft 'com.mojang:minecraft:1.20.1'
+    mappings loom.officialMojangMappings()
+    modImplementation 'net.fabricmc:fabric-loader:0.15.11'
+}
+
+tasks.withType(JavaCompile).configureEach {
+    it.options.release = 17
+}
