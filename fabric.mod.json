@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "leanfps",
+  "version": "0.1.0",
+  "name": "LeanFPS",
+  "description": "Lightweight FPS boosting Fabric mod for Minecraft 1.20.1.",
+  "environment": "client",
+  "entrypoints": {},
+  "mixins": [
+    "leanfps.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.15.11",
+    "minecraft": "1.20.1",
+    "java": ">=17"
+  }
+}
